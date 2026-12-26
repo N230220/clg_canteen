@@ -1,4 +1,4 @@
-const canteenname="RGUKT Nuzvid";
+const canteenname="RGUKT Canteen";
 const gstrate=0.05;
 const discountrate=0.10;
 let cart=[]
