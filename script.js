@@ -185,3 +185,7 @@ if (window.particlesJS) {
     retina_detect: true                
   });
 }
+// AOS scroll animation
+if (window.AOS) {
+  AOS.init({ duration: 1000, once: true });
+}

@@ -10,6 +10,8 @@
   <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -44,7 +46,7 @@
 
     <section class="menu-section" id="menu">
       <div class="section-wrap">
-        <div class="section-heading menu-heading"><h2>Today's <span>Food Menu</span></h2></div>
+        <div class="section-heading menu-heading" data-aos="fade-up"><h2>Today's <span>Food Menu</span></h2></div>
         <div class="menu-toolbar"><label class="search-box"><input type="search" id="foodSearch" placeholder="Search food..."></label><span class="menu-count" id="menuCount"></span></div>
         <div class="filters" id="filters">
           <button class="button button-outline active" data-category="All">All</button>
@@ -76,7 +78,7 @@
       </div>
     </section>
 
-    <section class="section-wrap" id="orders">
+    <section class="section-wrap" id="orders" data-aos="zoom-in">
       <h2>My Orders</h2>
       <div id="orderList"></div>
     </section>
