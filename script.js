@@ -165,3 +165,23 @@ if (window.VanillaTilt) {
   cards.forEach((card) => card.classList.add("tilt-card"));
   VanillaTilt.init(cards, { max: 12, speed: 400, scale: 1.04, glare: true, "max-glare": 0.25 });
 }
+if (window.particlesJS) {              
+  particlesJS("particles", {           
+    particles: {
+      number: { value: 60 },           
+      color: { value: "#246b50" },
+      opacity: { value: 0.4 },
+      size: { value: 3, random: true },
+      line_linked: { color: "#246b50", opacity: 0.25, distance: 140 },
+      move: { speed: 2 }
+    },
+    interactivity: {
+      detect_on: "canvas",
+      events: {
+        onhover: { enable: true, mode: "grab" },  
+        onclick: { enable: true, mode: "push" }   
+      }
+    },
+    retina_detect: true                
+  });
+}
