@@ -189,3 +189,8 @@ if (window.particlesJS) {
 if (window.AOS) {
   AOS.init({ duration: 1000, once: true });
 }
+// GSAP entrance animation
+if (window.gsap) {
+  gsap.from(".hero h1", { x: -100, opacity: 0, duration: 1 });
+  gsap.from(".hero-actions", { y: 40, opacity: 0, duration: 1, delay: 0.5 });
+}
