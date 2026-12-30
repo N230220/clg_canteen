@@ -219,3 +219,14 @@ a { color: inherit; text-decoration: none; }
   .food-image { height: 180px; }.hero h1 { font-size: 53px; }
   .cart-row { grid-template-columns: 1fr auto; }.cart-subtotal { grid-column: 1 / -1; text-align: left; }
 }
+/* Canteen app */
+.typed-line { min-height: 32px; color: var(--orange); font: 600 21px "Outfit", sans-serif; }
+.food-card.tilt-card { transition: box-shadow .2s; }
+.food-card[hidden] { display: none; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.filters .active { color: white; background: var(--green); }
+#checkoutForm .field { margin: 0 0 10px; background: white; }
+#orders { padding-block: 62px; }
+.order-card { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; padding: 17px; border: 1px solid var(--line); border-radius: 12px; }
+.order-card p { margin: 0; color: var(--muted); font-size: 12px; }
+.ready { color: var(--green); }
